@@ -1,0 +1,1 @@
+{"request_id": "fc7aedc8-8d6c-4378-b079-11564002aef5", "model_version": "iris-v1", "git_sha": "abc1234", "mlflow_run_id": "5463ecc8b2124cfda301c55b4530d683", "prediction": 0, "confidence": 1.0, "latency_ms": 4, "user_id_pseudo": "ff53ab0dd820a3ea95688085600b6df51423c18b3fccd661d32071af8841611e"}
